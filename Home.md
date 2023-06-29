@@ -1,6 +1,6 @@
 Slowly learning to accept js into my life...
 
-## Lexical/Static Scoping
+## Variables & Scoping(Lexical/Static)
 
 ```
 // Global scope (name, getName)
@@ -42,6 +42,7 @@ Syntax:
 let function_name = function(){}
 ```
 
+## Arrays
 
 
 ## Objects
